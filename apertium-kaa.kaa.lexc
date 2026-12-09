@@ -29607,7 +29607,8 @@ waqıf:waqıf N1 ;
 waqıtlı:waqıtlı A2 ;
 waqıtsha:waqıtsha A1 ;
 waqıtsız:waqıtsız A1 ;
-waqıt:waqıt N1 ;
+waqıt:waq%{y%}t N1 ; ! "time"
+waqıt:waqıt N1 ; ! "time" Dir/LR
 waqtılı%-waqtılı:waqtılı%-waqtılı A2 ;
 waqtınsha:waqtınsha N1 ;
 waqtıxoshlıq:waqtıxoshlıq N1 ;
